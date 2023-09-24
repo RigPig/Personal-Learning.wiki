@@ -16,4 +16,6 @@ My other basic apache server acting as the client requesting a certificate.
 _Always remember that a CA needs parameters to be met and files to be initialized for proper issuance and management of certificates._
 
 **Using OpenSSL for keys and certificates**
-
+- openSSL is a software library for everything cryptography
+- I am making my CA's private key "openssl genrsa -des3 -out private/cakey.pem 2048" 
+* parameters include '-des3' to use Triple DES as the encryption algorithm, '-out private/cakey.pem' to store the key, '2048' key length of 2048 bits.
