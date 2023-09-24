@@ -1,0 +1,12 @@
+- Setting up a basic CentOS ISO in vmware workstation to act as my CA
+- My other basic apache server acting as the client requesting a certificate
+
+**preparing my CA server**
+* basic prep
+- Normal VM setup, assigning a root password and networking the box
+- Since I will be secure copying files like the CSR and certificate between my two servers, I add a user to be able to do this
+- get an IP with dhclient, allow listening / firewall for SSH port 22. 
+* file system prep
+- In the default CA directory '/etc/pki/CA' i'm making a file for the CA to keep track of certificates, index.txt. I assigned a serial number of 1000 so my CA can assign serial numbers to certificates.
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/8edf31fc-9e2e-4d22-ae85-bde8382cf81d)
+_Always remember that a CA needs parameters to be met and files to be initialized for proper issuance and management of certificates._
