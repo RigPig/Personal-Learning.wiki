@@ -1,5 +1,6 @@
-- Setting up a basic CentOS ISO in vmware workstation to act as my CA
-- My other basic apache server acting as the client requesting a certificate
+To Start:
+Setting up a basic CentOS ISO in vmware workstation to act as my CA
+My other basic apache server acting as the client requesting a certificate
 
 **preparing my CA server**
 * basic prep
