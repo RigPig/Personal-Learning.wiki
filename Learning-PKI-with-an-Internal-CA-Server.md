@@ -14,3 +14,6 @@ My other basic apache server acting as the client requesting a certificate.
 ![image](https://github.com/RigPig/Personal-Learning/assets/90580134/8edf31fc-9e2e-4d22-ae85-bde8382cf81d)
 
 _Always remember that a CA needs parameters to be met and files to be initialized for proper issuance and management of certificates._
+
+**Using OpenSSL for keys and certificates**
+
