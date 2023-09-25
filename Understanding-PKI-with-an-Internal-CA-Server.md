@@ -39,3 +39,5 @@ _Always remember that a CA needs parameters to be met and files to be initialize
 5 '-key private/cakey.pem' specifying the private key I just made
 
 6 '-out cacert.pem' the CA cert output file
+
+## **Creating the cert request on my web server**
