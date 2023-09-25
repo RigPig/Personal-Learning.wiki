@@ -41,3 +41,18 @@ _Always remember that a CA needs parameters to be met and files to be initialize
 6 '-out cacert.pem' the CA cert output file
 
 ## **Creating the cert request on my web server**
+
+- on my web server, I am making a private key and a CSR request
+- 'openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr'
+
+1 'openssl req' generate a private key and a CSR file
+2 '-newkey rsa:2048' generates a private key length 2048 bits 
+3 '-keyout websrv.key' the private key will be this file output
+4 '-out websrv.csr' the CSR output file
+
+## **Signing the certificate and getting it to my web server**
+- On my CA server, I ran issue a cert with 'openssl ca -out websrv.crt -infiles websrv.csr'
+
+1 'openssl ca' to sign the cert
+2 '-out websrv.crt' the certificate output file
+3 '-infiles websrv.csr' the CSR that is being signed
