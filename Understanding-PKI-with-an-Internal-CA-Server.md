@@ -51,8 +51,12 @@ _Always remember that a CA needs parameters to be met and files to be initialize
 4 '-out websrv.csr' the CSR output file
 
 ## **Signing the certificate and getting it to my web server**
+- SCP'd the csr file to my CA server
 - On my CA server, I ran issue a cert with 'openssl ca -out websrv.crt -infiles websrv.csr'
 
 1 'openssl ca' to sign the cert
 2 '-out websrv.crt' the certificate output file
 3 '-infiles websrv.csr' the CSR that is being signed
+
+-SCP'd the certificate file to my web server
+
