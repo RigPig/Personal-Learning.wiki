@@ -19,3 +19,11 @@ _Always remember that a CA needs parameters to be met and files to be initialize
 - openSSL is a software library for everything cryptography
 - I am making my CA's private key "openssl genrsa -des3 -out private/cakey.pem 2048" 
 * parameters include '-des3' to use Triple DES as the encryption algorithm, '-out private/cakey.pem' to store the key in file cakey.pem, '2048' key length of 2048 bits.
+- I am making my CA certificate "openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem" 
+* parameters include:
+* 'openssl req' creating a CA certificate
+* '-new' specifying a new certificate request
+* '-x509' specifying a self assigned cert
+* '-days 365' the validity period
+* '-key private/cakey.pem' specifying the private key I just made
+* '-out cacert.pem' the CA cert output f ile
