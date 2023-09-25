@@ -1,4 +1,4 @@
-# ## To Start:
+#  To Start:
 
 Setting up a basic CentOS ISO in vmware workstation to act as my CA.
 
