@@ -1,10 +1,10 @@
-To Start:
+# ## To Start:
 
 Setting up a basic CentOS ISO in vmware workstation to act as my CA.
 
 My other basic apache server acting as the client requesting a certificate.
 
-**Preparing my CA server**
+## **Preparing my CA server**
 * basic prep
 - Normal VM setup, assigning a root password and networking the box
 - Since I will be secure copying files like the CSR and certificate between my two servers, I add a user to be able to do this
