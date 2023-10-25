@@ -9,3 +9,14 @@ If any of the above conditions are met, a 403 response is sent and the IP addres
 # Installing mod_evasive
 * Install EPEL repo, allows for creation, maintaining and managing of open source add-on software packages for enterprise linux
 ![image](https://github.com/RigPig/Personal-Learning/assets/90580134/0e096c53-69e8-4e0c-a411-3e4b9d57dd8f)
+* Installing mod_evasive module
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/6539606f-05ec-4adc-baff-7e9c411c30cb)
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/d73f17f5-a529-4d2e-b610-411be3ee1b5f)
+# Testing mod_evasive
+* I will be using a perl script, test.pl, written by the mod_evasive devs. It is installed in location:
+/usr/share/doc/mod_evasive-1.10.1/test.pl
+This test script will request the same page from my apache server 100 times in a row to trigger mod_evasive. I execute the script:
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/fa870143-3900-4671-a73d-2d98c48b1c4e)
+
+
+
