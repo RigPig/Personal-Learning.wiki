@@ -28,6 +28,8 @@ If any of the above conditions are met, a 403 response is sent and the IP addres
 2. DOSSiteCount and DOSBlockingPeriod
 * Specifies threshold for number of requests an IP can make to my server within a specified time frame before it is considered sus and is blocked
 * Similar to DOSPageCount, defines the duration for which an IP will be blocked from accessing my server after exceeding the 'DOSSiteCount' threshold
-
-
+* To test this, I am changing the DOSPageInterval from 1 second to 20 seconds. Reloading my web server page more than twice in 20 seconds will blacklist the IP.
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/5e603c1c-5195-40cb-a8f3-e653beffbef3)
+* To end off, I will configure it so that if someone sends more than 50 requests to my web server (DosSiteCount) in 1 second (DoSSiteInterval) the IP will be blacklisted.
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/767663a1-4035-40d5-9dcf-9e38ab51e690)
 
