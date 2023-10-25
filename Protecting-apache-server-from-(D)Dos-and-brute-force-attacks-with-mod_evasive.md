@@ -1,8 +1,8 @@
 The module works by creating an internal dynamic table of IP addresses and URIs as well as denying any single IP address from any of the following:
 
-Requesting the same page more than a few times per second
-Making more than 50 concurrent requests on the same child per second
-Making any requests while temporarily blocklisted
+* Requesting the same page more than a few times per second
+* Making more than 50 concurrent requests on the same child per second
+* Making any requests while temporarily blocklisted
 
 If any of the above conditions are met, a 403 response is sent and the IP address is logged. Optionally, an email notification can be sent to the server owner or a system command can be run to block the IP address
 
