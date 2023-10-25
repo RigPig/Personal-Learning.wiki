@@ -17,6 +17,17 @@ If any of the above conditions are met, a 403 response is sent and the IP addres
 /usr/share/doc/mod_evasive-1.10.1/test.pl
 * This test script will request the same page from my apache server 100 times in a row to trigger mod_evasive. I execute the script:
 ![image](https://github.com/RigPig/Personal-Learning/assets/90580134/fa870143-3900-4671-a73d-2d98c48b1c4e)
+* 100 requests are made to my web server and are all denied
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/623d4063-fcbb-4ae2-a6ff-1b32849c092a)
+* We can see in the log files that a possible DoS attack is indicated, and mod_evasive blocks the IP.
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/59504465-8519-428e-8c6c-103d53180704)
+# Customizing mod_evasive
+* mod_evasive can be easily customized through the mod_evasive.conf configuration file
+1. DOSPageCount
+* DOSPageCount sets a threshold of how many times a client IP can load a single page during the DOSPageInterval.
+2. DOSSiteCount and DOSBlockingPeriod
+* Specifies threshold for number of requests an IP can make to my server within a specified time frame before it is considered sus and is blocked
+* Similar to DOSPageCount, defines the duration for which an IP will be blocked from accessing my server after exceeding the 'DOSSiteCount' threshold
 
 
 
