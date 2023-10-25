@@ -15,7 +15,7 @@ If any of the above conditions are met, a 403 response is sent and the IP addres
 # Testing mod_evasive
 * I will be using a perl script, test.pl, written by the mod_evasive devs. It is installed in location:
 /usr/share/doc/mod_evasive-1.10.1/test.pl
-This test script will request the same page from my apache server 100 times in a row to trigger mod_evasive. I execute the script:
+* This test script will request the same page from my apache server 100 times in a row to trigger mod_evasive. I execute the script:
 ![image](https://github.com/RigPig/Personal-Learning/assets/90580134/fa870143-3900-4671-a73d-2d98c48b1c4e)
 
 
