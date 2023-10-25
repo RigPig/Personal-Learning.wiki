@@ -1,5 +1,6 @@
 # XSS
 * I opened a browser and request a simulated bad page from my server with the <script> tag (used in XSS attacks), for mod_sec to flag.
+
 ![image](https://github.com/RigPig/Personal-Learning/assets/90580134/b2bd017d-b591-4120-b1cf-7ff493d5f29b)
 * In the modsec audit log, I can see how it was blocked according to its ruleset
 ![image](https://github.com/RigPig/Personal-Learning/assets/90580134/9a2403d4-ee75-4764-9733-8322d74372d4)
