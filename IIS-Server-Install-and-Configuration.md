@@ -15,7 +15,8 @@
 * I saved a simple .txt document as an .html document to the default path for the website I just made
 ![image](https://github.com/RigPig/Personal-Learning/assets/90580134/d14ac119-fcb3-46de-a15c-8d973c22d53f)
 * I added it as a default document in the IIS manager
+
 ![image](https://github.com/RigPig/Personal-Learning/assets/90580134/0b4fe424-4074-4450-873d-9bd5eac27a78)
 
-* Setting up a basic website on IIS, configuring its authentication settings and specifying a default document is easy in Windows Server. This is a great foundational building block as I continue to work with different types of web servers across different operating systems. 
+** Setting up a basic website on IIS, configuring its authentication settings and specifying a default document is easy in Windows Server. This is a great foundational building block as I continue to work with different types of web servers across different operating systems. **
 
