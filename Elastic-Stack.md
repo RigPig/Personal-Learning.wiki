@@ -6,6 +6,7 @@ The Elastic Stack consists of four main components: Beats, Logstash, Elasticsear
 **Elastic Search** - The search and analytics engine that does all the indexing. ES is run as nodes, each node has an ID and name, and each node belongs to a single cluster. Nodes span across different machines
 
 ![image](https://github.com/RigPig/Personal-Learning/assets/90580134/7ce0fafa-e410-4b17-b40d-2b4699b23bf1)
+
 A cluster of four nodes
 
 
