@@ -11,6 +11,7 @@ A cluster of four nodes
 
 - Since they all belong to the same cluster, they can accomplish tasks easier, like storing data
 - Data is (usually) stored in JSON documents, documents that share similar traits or whatever parameter you want are grouped into an index
+An example of this in a security mindset could be documents containing log information, and they are grouped into an index based on severity level, IPs, etc. 
 
 
 
