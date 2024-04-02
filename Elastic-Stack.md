@@ -16,7 +16,8 @@ A cluster of four nodes
 An example of this in a security mindset could be documents containing log information, and they are grouped into an index based on severity level, IPs, etc. 
 
 ***
-
+## Shards
+Indexes are not actually saved on disk. They just keep track of the data and where it is stored. What exists on disk is a shard. 
 
 
 
