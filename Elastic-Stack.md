@@ -1,4 +1,4 @@
-**Elastic Stack** for data consumption and real-time data analysis with visualization from kabana makes it an amazing tool I need to learn
+### **Elastic Stack** for data consumption and real-time data analysis with visualization from kabana makes it an amazing tool I need to learn
 I will be noting how Elastic Stack works in a study format
 
 The Elastic Stack consists of four main components: Beats, Logstash, Elasticsearch, and Kibana.
@@ -11,7 +11,10 @@ A cluster of four nodes
 
 - Since they all belong to the same cluster, they can accomplish tasks easier, like storing data
 - Data is (usually) stored in JSON documents, documents that share similar traits or whatever parameter you want are grouped into an index
+
 An example of this in a security mindset could be documents containing log information, and they are grouped into an index based on severity level, IPs, etc. 
+
+***
 
 
 
