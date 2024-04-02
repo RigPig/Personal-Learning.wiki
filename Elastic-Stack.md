@@ -1,4 +1,4 @@
-### **Elastic Stack** 
+## **Elastic Stack** 
 for data consumption and real-time data analysis with visualization from kabana, it is an amazing tool I need to learn
 I will be noting how Elastic Stack works in a study format
 
