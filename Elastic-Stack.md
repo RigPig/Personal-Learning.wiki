@@ -20,6 +20,7 @@ An example of this in a security mindset could be documents containing log infor
 Indexes are not actually saved on disk. They just keep track of the data and where it is stored. What exists on disk is a shard. 
 Following the past example, the index with the log information would have shards on different nodes, since one node probably can't hold all the information.
 ![image](https://github.com/RigPig/Personal-Learning/assets/90580134/80956fc8-1986-4aff-96e1-3cc52d8c5795)
+- You can add shards distributed across nodes to hold as much as needed. This scales horizontally, you can add nodes and shards given amount of data stored
 
 
 
