@@ -9,6 +9,8 @@ A cluster of four nodes
 
 ![image](https://github.com/RigPig/Personal-Learning/assets/90580134/7ce0fafa-e410-4b17-b40d-2b4699b23bf1)
 
+- Since they all belong to the same cluster, they can accomplish tasks easier, like storing data
+- Data is (usually) stored in JSON documents, documents that share similar traits or whatever parameter you want are grouped into an index
 
 
 
