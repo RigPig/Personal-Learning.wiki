@@ -1,0 +1,7 @@
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/a05a1e75-7977-4ae0-88ff-8aa61dac8d2d)
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/317210b3-1c3b-428a-8f92-44a9692bc441)
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/c60e87ca-a638-4ed9-8f84-c484aaccef73)
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/c78a917d-0d5e-47d8-90dd-5344ed3517eb)
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/d4074e1f-ebff-4daf-81e3-acfc23006486)
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/dcf1585c-cee3-4d8a-ac30-6c2adee949e9)
+![image](https://github.com/RigPig/Personal-Learning/assets/90580134/046493dc-8fc9-43f5-9f32-443a65aadac7)
