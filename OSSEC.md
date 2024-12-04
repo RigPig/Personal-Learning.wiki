@@ -9,3 +9,17 @@
 `apt-get install build-essential make zlib1g-dev libpcre2-dev libevent-dev libssl-dev`
 - On Ubuntu you will need the build-essential package in order to compile and install OSSEC.
 To install the package run the following command.
+`apt-get install build-essential zlib1g-dev`
+- To use the system’s pcre2 libraries, install the libpcre2 development package:
+`apt-get install libpcre2-dev`
+## Installation of OSSEC HIDS is very simple, the install.sh shell script automating most of it. 
+`                        wget -q -O - https://updates.atomicorp.com/installers/atomic | sudo bash
+
+                        # Update apt data
+                        sudo apt-get update
+
+                        # Server
+                        sudo apt-get install ossec-hids-server
+
+                        # Agent
+                        sudo apt-get install ossec-hids-agent`
