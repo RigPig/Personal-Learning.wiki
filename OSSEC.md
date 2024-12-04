@@ -38,4 +38,5 @@ Configure log monitoring paths.
 - On the OSSEC Manager, create a key for each Windows agent:
 `sudo /var/ossec/bin/manage_agents`
 - Follow the prompts to add the agent IP and copy the created key.
-## 
+## Download and Install the OSSEC Windows Agent
+- Download the OSSEC agent from the [download page](https://www.ossec.net/register-for-ossec/)
