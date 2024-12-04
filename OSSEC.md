@@ -23,3 +23,14 @@ To install the package run the following command.
 
                         # Agent
                         sudo apt-get install ossec-hids-agent`
+- Start OSSEC: 
+`sudo /var/ossec/bin/ossec-control start`
+## Configure OSSEC
+- Modify the configuration file:
+`sudo nano /var/ossec/etc/ossec.conf`
+
+- Adjust settings, such as:
+Enable email notifications.
+Add agents' IP addresses.
+Configure log monitoring paths.
+
