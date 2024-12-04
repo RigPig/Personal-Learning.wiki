@@ -47,3 +47,17 @@ Run the installer on the Windows machine.
 > Choose the default installation directory.
 
 > Set the agent to connect to the OSSEC Manager by providing the manager's IP address.
+## Configure the Windows Agent
+- Open OSSEC Agent Manager:
+
+After installation, open the OSSEC Agent Manager from the Start menu.
+- Add the Agent Key:
+
+Click on Manage > Add Key.
+Paste the agent key generated earlier on the OSSEC Manager.
+- Test Connectivity:
+
+Use the Test button in the OSSEC Agent Manager to verify communication with the OSSEC Manager.
+- Start the Agent:
+
+Click Start in the OSSEC Agent Manager to start the agent service.
