@@ -34,4 +34,8 @@ Enable email notifications.
 Add agents' IP addresses.
 Configure log monitoring paths.
 # Step 3: Install and Configure OSSEC Agents
-
+## Prepare the OSSEC Manager
+- On the OSSEC Manager, create a key for each Windows agent:
+`sudo /var/ossec/bin/manage_agents`
+- Follow the prompts to add the agent IP and copy the created key.
+## 
