@@ -45,4 +45,5 @@ Configure log monitoring paths.
 Run the installer on the Windows machine.
 > During installation:
 > Choose the default installation directory.
+
 > Set the agent to connect to the OSSEC Manager by providing the manager's IP address.
