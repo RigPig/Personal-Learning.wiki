@@ -33,4 +33,5 @@ To install the package run the following command.
 Enable email notifications.
 Add agents' IP addresses.
 Configure log monitoring paths.
+# Step 3: Install and Configure OSSEC Agents
 
